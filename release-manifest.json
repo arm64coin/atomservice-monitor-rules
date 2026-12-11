@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "bundle": "bundle-2026.12.11.1",
-  "createdAt": "2026-12-11T10:20:49Z",
+  "bundle": "bundle-2026.12.11.2",
+  "createdAt": "2026-12-11T10:40:35Z",
   "android": {
     "version": "0.2.0",
     "versionCode": 3,
     "apkCertificateSha256": "42e72feee0611422b052b3f73a3c7036e2a36769827ace0f772ddd57444f1146"
   },
   "scriptable": {
-    "version": "1.7"
+    "version": "1.7.1"
   },
   "rules": {
     "revision": 2,
@@ -24,14 +24,14 @@
       "sha256": "2901e1ff1c9e7dd01f0968f5eee41fe7a529f7ed02a15423212e1bb9301a4e40"
     },
     {
-      "file": "AtomService-Monitor-iOS-1.7.js",
-      "bytes": 42285,
-      "sha256": "4bad667f27a32fedad3a30f9d07458aedea7440d6a8994e4e145b3f76d813ce9"
+      "file": "AtomService-Monitor-iOS-1.7.1.js",
+      "bytes": 42384,
+      "sha256": "406f80a42d1b21a6930b9959d8985ea843f8432f02e77e90d8675f26da559f95"
     },
     {
-      "file": "AtomService-Monitor-iOS-1.7.zip",
-      "bytes": 32081,
-      "sha256": "1814cef6420e314aabee21ddaeff455d3e7994e653ab8209b3450c896d9a4c11"
+      "file": "AtomService-Monitor-iOS-1.7.1.zip",
+      "bytes": 32704,
+      "sha256": "0b9f2fcdde7ccf530758a4111dd5c947251c96ea8726c2224b7fb8ebbe59cd42"
     },
     {
       "file": "AtomService-Rules-v2.zip",
@@ -40,8 +40,8 @@
     },
     {
       "file": "INSTALL-RU.md",
-      "bytes": 7680,
-      "sha256": "a745d85a5bbad583df312299fdfeb3439c1efa9dec951333f79ce76f318059e8"
+      "bytes": 7686,
+      "sha256": "21a8609fa86c5d5307dc61802d5d208fec50f8643fd47cd2adeefe271fec8179"
     }
   ]
 }
