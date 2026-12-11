@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "bundle": "bundle-2026.12.11.2",
-  "createdAt": "2026-12-11T10:40:35Z",
+  "bundle": "bundle-2026.12.11.3",
+  "createdAt": "2026-12-11T11:05:41Z",
   "android": {
-    "version": "0.2.0",
-    "versionCode": 3,
+    "version": "0.2.1",
+    "versionCode": 4,
     "apkCertificateSha256": "42e72feee0611422b052b3f73a3c7036e2a36769827ace0f772ddd57444f1146"
   },
   "scriptable": {
-    "version": "1.7.1"
+    "version": "1.8"
   },
   "rules": {
     "revision": 2,
@@ -19,29 +19,35 @@
   },
   "assets": [
     {
-      "file": "AtomService-Monitor-Android-0.2.0.apk",
-      "bytes": 43301727,
-      "sha256": "2901e1ff1c9e7dd01f0968f5eee41fe7a529f7ed02a15423212e1bb9301a4e40"
+      "file": "P-Svitlo-Android-0.2.1.apk",
+      "bytes": 43303755,
+      "sha256": "88842b184248444cd9a0af8838935e5325e53239663387bae26e3ed8ee81d4b3"
     },
     {
-      "file": "AtomService-Monitor-iOS-1.7.1.js",
-      "bytes": 42384,
-      "sha256": "406f80a42d1b21a6930b9959d8985ea843f8432f02e77e90d8675f26da559f95"
+      "file": "P-Svitlo-iOS-1.8.js",
+      "bytes": 43373,
+      "sha256": "757ffe2377aeb204cd0c1b0ae9341795511e3517829b10fe56dacf3676138f1f"
     },
     {
-      "file": "AtomService-Monitor-iOS-1.7.1.zip",
-      "bytes": 32704,
-      "sha256": "0b9f2fcdde7ccf530758a4111dd5c947251c96ea8726c2224b7fb8ebbe59cd42"
+      "file": "P-Svitlo-iOS-1.8.zip",
+      "bytes": 34030,
+      "sha256": "04aa7812886061a9ca105d7727a684587310942d1566918a68205ae55fd58df3"
     },
     {
-      "file": "AtomService-Rules-v2.zip",
+      "file": "P-Svitlo-Rules-v2.zip",
       "bytes": 8272,
       "sha256": "2cafaa0bc306450471ac941fa1b1bdd8ae80c40c38e57298f3845b88ca3d898c"
     },
     {
+      "file": "P-Svitlo-Widget-Preview.png",
+      "bytes": 163817,
+      "sha256": "3d47c3fcedfc75bab3e6d710960ad57c57e4a9922f3dac61315b641fa37b482c"
+    },
+    {
       "file": "INSTALL-RU.md",
-      "bytes": 7686,
-      "sha256": "21a8609fa86c5d5307dc61802d5d208fec50f8643fd47cd2adeefe271fec8179"
+      "bytes": 8007,
+      "sha256": "b82612517080771fa5f8de5524ba69104e384dae3d1d554459f2f8c0dfc578ec"
     }
-  ]
+  ],
+  "product": "П-Світло"
 }
